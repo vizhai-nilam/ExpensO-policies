@@ -12,8 +12,8 @@
   // Mirrors the app: the Classic (blue) theme in System / Light / Dark.
   var THEMES = {
     'system':        { label: 'System' },
-    'classic-light': { label: 'Light', color: '#E9EFFA' },
-    'classic-dark':  { label: 'Dark', color: '#0C1322' }
+    'classic-light': { label: 'Light', color: '#E6F2FF' },
+    'classic-dark':  { label: 'Dark', color: '#061322' }
   };
   var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 
@@ -27,7 +27,7 @@
     root.setAttribute('data-theme', t);
     root.setAttribute('data-pref', pref);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', (THEMES[t] || {}).color || '#E9EFFA');
+    if (meta) meta.setAttribute('content', (THEMES[t] || {}).color || '#E6F2FF');
     document.querySelectorAll('[data-set-theme]').forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.getAttribute('data-set-theme') === pref));
     });

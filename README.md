@@ -10,7 +10,8 @@ Console.
 - `data-deletion.html` — Data Deletion instructions (the URL Play Console's
   "Data safety" section needs)
 - `disclosures.html` — the first-run in-app disclosure summary
-- `site.css` / `site.js` — shared dual-tone design system (left sidebar + themed cards), theme picker, display size. System fonts only; no external requests, no analytics
+- `site.css` / `site.js` — the app’s sky blue theme, theme picker, display size. No fonts are downloaded (Google Sans is used only if installed); no external requests, no analytics
+- `images/app-*.webp` — renders of the current app screens with sample data
 
 These mirror `documentation/legal/*.md` in the main ExpensO repo. If those
 change, regenerate these pages to match and bump the version/date shown at
