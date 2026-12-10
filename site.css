@@ -591,3 +591,19 @@ html:not([data-sb]) .sb-tab .ico { transform: scaleX(-1); }
 .bills-note { font-size: .84rem; color: var(--muted); margin: 12px 0 22px; }
 @media (max-width: 900px) { .bills { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .bills { grid-template-columns: minmax(0, 1fr); } }
+
+/* --- Google Play mark, Auto-capture section --- */
+.gplay { width: 26px; height: 26px; padding: 3px; background: #fff; border-radius: 7px; box-sizing: border-box; }
+.newpill { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 14px; padding: 5px 12px 5px 6px; border-radius: 999px; border: 1.25px solid var(--card-border); background: var(--card); color: var(--ink); font-size: .82rem; font-weight: 600; text-decoration: none; }
+.newpill b { background: var(--accent); color: var(--on-accent); font-size: .68rem; letter-spacing: .08em; padding: 3px 8px; border-radius: 999px; text-transform: uppercase; }
+.newpill:hover { border-color: var(--accent); }
+.ac-mock { display: grid; gap: 10px; padding: 22px; border: 1.25px solid var(--card-border); border-radius: 16px; background: var(--card); max-width: 420px; justify-self: center; width: 100%; }
+.ac-step { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; align-items: start; }
+.ac-n { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: var(--on-accent); font-weight: 700; font-size: .85rem; }
+.ac-sms { border: 1.25px solid var(--card-border); border-radius: 12px; padding: 10px 12px; background: color-mix(in srgb, var(--accent) 7%, var(--card)); }
+.ac-sms small { color: var(--muted); font-size: .72rem; font-weight: 600; }
+.ac-sms p { margin: 4px 0 0; font-size: .86rem; color: var(--ink); }
+.ac-down { margin-inline-start: 40px; font-size: .78rem; font-weight: 700; color: var(--accent-text); }
+.ac-mock .row-card .label { margin-top: 2px; }
+.ac-note { color: var(--muted); font-size: .72rem; margin-inline-start: 40px; }
+@media (max-width: 760px) { .ac-mock { padding: 16px; } }
